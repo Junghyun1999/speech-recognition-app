@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/speech-recognition-app/static/css/main.98eb7876.css",
+    "main.js": "/speech-recognition-app/static/js/main.42533841.js",
+    "static/js/453.c97ec525.chunk.js": "/speech-recognition-app/static/js/453.c97ec525.chunk.js",
+    "index.html": "/speech-recognition-app/index.html",
+    "main.98eb7876.css.map": "/speech-recognition-app/static/css/main.98eb7876.css.map",
+    "main.42533841.js.map": "/speech-recognition-app/static/js/main.42533841.js.map",
+    "453.c97ec525.chunk.js.map": "/speech-recognition-app/static/js/453.c97ec525.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.98eb7876.css",
+    "static/js/main.42533841.js"
+  ]
+}
